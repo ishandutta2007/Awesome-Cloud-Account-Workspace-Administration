@@ -1,28 +1,18 @@
-# Awesome-Cloud-Account-Workspace-Administration
-
-## Top Cloud Account & Workspace Administration Tools Ecosystem
-
-
-
-
-
 <div align="center">
 
+![Awesome Cloud Account & Workspace Administration Banner](assets/banner.svg)
 
+# 🚀 Awesome Cloud Account & Workspace Administration
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+### 🌐 Top Cloud Account Control Planes, Workspace Administration, IAM & Policy-as-Code Ecosystem
 
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration?style=social" alt="GitHub Forks" /></a>
+<a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square" alt="Contributions Welcome" /></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License: MIT" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -149,3 +139,52 @@ Below is a detailed comparison of commercial Cloud Account Consoles, Workspace A
 | **[Snowflake Snowsight](https://snowflake.com)** | **~$90B–$120B Public Market Cap** (NYSE: SNOW) | ❄️ Unified SQL/Python workspace and multi-account Organization console governing virtual warehouses, Horizon Catalog, and data sharing. | Role-Based Access Control (RBAC), Network Policies, Tri-Secret Secure, Trust Center & FinOps budgets | **Consumption-based** (Compute starts at **$2.00/credit** Standard; **$3.00/credit** Enterprise; Storage ~$23/TB/mo) | **No permanent free tier**; **30-day free trial** with **$400 in free compute/storage credits** |
 
 | **[MongoDB Atlas Console](https://mongodb.com)** | **~$20B+ Public Market Cap** (NASDAQ: MDB) | 🍃 Multi-cloud database organization & project console administering dedicated clusters, network peering, and Atlas Stream Processing. | Organization/Project RBAC, federated SSO, PrivateLink, KMS encryption, Database Auditing | **Usage-based** (Flex clusters from **~$8–$30/mo**; Dedicated M10+ from **~$0.08/hr** / ~$57/mo) | **Permanent Free Tier**: **M0 Shared Cluster** (512 MB storage, shared RAM) free forever across AWS, GCP & Azure |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Below is a curated list of leading open-source **Infrastructure-as-Code (IaC)**, **Kubernetes Multi-Tenant Control Planes**, **Identity & Access Management (IAM)**, **Policy-as-Code**, and **Self-Hosted Workspace** repositories, **sorted by GitHub star count (descending)**:
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category | Description |
+|:---|:---|:---|:---|
+| **[HashiCorp Terraform](https://github.com/hashicorp/terraform)** | [![Stars](https://img.shields.io/github/stars/hashicorp/terraform?style=social&color=white)](https://github.com/hashicorp/terraform/stargazers) | 🏗️ IaC Engine | Industry-standard declarative Infrastructure-as-Code tool for provisioning and managing multi-cloud accounts, workspaces, and resources. |
+| **[Keycloak](https://github.com/keycloak/keycloak)** | [![Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers) | 🔐 Identity & Access (IAM) | Open-source Identity and Access Management supporting SSO, SAML 2.0, OIDC, OAuth 2.0, and centralized user federation. |
+| **[Rancher](https://github.com/rancher/rancher)** | [![Stars](https://img.shields.io/github/stars/rancher/rancher?style=social&color=white)](https://github.com/rancher/rancher/stargazers) | ☸️ Multi-Cluster Control Plane | Complete container management platform for operating multi-tenant Kubernetes clusters across clouds and on-prem. |
+| **[OpenTofu](https://github.com/opentofu/opentofu)** | [![Stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers) | 🏗️ IaC Engine | Community-driven, Linux Foundation-backed open-source fork of Terraform with state encryption and open governance. |
+| **[Teleport](https://github.com/gravitational/teleport)** | [![Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers) | 🛡️ Zero-Trust Access | Identity-aware infrastructure access plane for SSH, Kubernetes, databases, and cloud consoles with session recording. |
+| **[Authentik](https://github.com/goauthentik/authentik)** | [![Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers) | 🔐 Identity Provider | Flexible, self-hosted Identity Provider (IdP) with visual authentication flows, SCIM, SAML, OIDC, and LDAP support. |
+| **[Pulumi](https://github.com/pulumi/pulumi)** | [![Stars](https://img.shields.io/github/stars/pulumi/pulumi?style=social&color=white)](https://github.com/pulumi/pulumi/stargazers) | 🏗️ IaC Engine | Modern Infrastructure-as-Code platform allowing teams to define cloud accounts and workspaces in TypeScript, Python, Go, and C#. |
+| **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** | [![Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers) | 📜 Policy-as-Code | General-purpose policy engine using `Rego` for unified authorization, admission control, and cloud compliance guardrails. |
+| **[Coder](https://github.com/coder/coder)** | [![Stars](https://img.shields.io/github/stars/coder/coder?style=social&color=white)](https://github.com/coder/coder/stargazers) | 💻 Cloud Workspaces | Self-hosted platform to provision ephemeral, Terraform-defined remote developer workspaces on Kubernetes or cloud VMs. |
+| **[Crossplane](https://github.com/crossplane/crossplane)** | [![Stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers) | ☸️ Cloud Control Plane | CNCF project turning Kubernetes into a universal cloud control plane for provisioning AWS, Azure, and GCP accounts and services. |
+| **[vCluster](https://github.com/loft-sh/vcluster)** | [![Stars](https://img.shields.io/github/stars/loft-sh/vcluster?style=social&color=white)](https://github.com/loft-sh/vcluster/stargazers) | ☸️ Multi-Tenancy | Lightweight virtual Kubernetes clusters that run inside namespaces of a shared host cluster for isolated team workspaces. |
+| **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** | [![Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers) | 📜 Cloud Governance | CNCF rules engine for real-time cloud security, FinOps cost optimization, tag compliance, and automated account remediation. |
+| **[Kyverno](https://github.com/kyverno/kyverno)** | [![Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers) | 📜 Policy-as-Code | Kubernetes-native policy engine to validate, mutate, and generate configurations without learning a separate policy language. |
+| **[Casdoor](https://github.com/casdoor/casdoor)** | [![Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers) | 🔐 Identity & SSO | UI-first Identity and Access Management (IAM) / Single Sign-On (SSO) platform supporting OAuth 2.0, OIDC, SAML, and CAS. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Account-Workspace-Administration&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Account-Workspace-Administration&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated directory helpful for your cloud platform engineering, FinOps, or IAM architecture, please consider **starring** ⭐ this repository and sharing it with your team!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on adding new Cloud Account Control Planes, Workspace Administration tools, or Open-Source Governance repositories.
+
+---
+
+## ⚖️ Disclaimer
+
+All product names, logos, pricing tiers, and valuations are the property of their respective owners and are provided for informational and comparison purposes only.
