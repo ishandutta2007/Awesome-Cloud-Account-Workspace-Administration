@@ -8,7 +8,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration?style=social" alt="GitHub_Stars" /></a>
 <a href="https://github.com/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-Account-Workspace-Administration?style=social" alt="GitHub Forks" /></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square" alt="Contributions Welcome" /></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License: MIT" /></a>
@@ -144,11 +144,11 @@ Below is a detailed comparison of commercial Cloud Account Consoles, Workspace A
 
 ## 🛠️ Open-Source GitHub Projects
 
-Below is a curated list of leading open-source **Infrastructure-as-Code (IaC)**, **Kubernetes Multi-Tenant Control Planes**, **Identity & Access Management (IAM)**, **Policy-as-Code**, and **Self-Hosted Workspace** repositories, **sorted by GitHub star count (descending)**:
+Below is a curated list of leading open-source **Infrastructure-as-Code (IaC)**, **Kubernetes Multi-Tenant Control Planes**, **Identity & Access Management (IAM)**, **Policy-as-Code**, and **Self-Hosted Workspace** repositories, **sorted by GitHub Stars_Count (descending)**:
 
 ### Top Open-Source Repositories (Ranked by Stars)
 
-| Repository | Stars | Category | Description |
+| Repository | GitHub_Stars | Category | Description |
 |:---|:---|:---|:---|
 | **[HashiCorp Terraform](https://github.com/hashicorp/terraform)** | [![Stars](https://img.shields.io/github/stars/hashicorp/terraform?style=social&color=white)](https://github.com/hashicorp/terraform/stargazers) | 🏗️ IaC Engine | Industry-standard declarative Infrastructure-as-Code tool for provisioning and managing multi-cloud accounts, workspaces, and resources. |
 | **[Keycloak](https://github.com/keycloak/keycloak)** | [![Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers) | 🔐 Identity & Access (IAM) | Open-source Identity and Access Management supporting SSO, SAML 2.0, OIDC, OAuth 2.0, and centralized user federation. |
