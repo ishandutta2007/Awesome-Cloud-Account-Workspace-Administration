@@ -169,13 +169,15 @@ Below is a curated list of leading open-source **Infrastructure-as-Code (IaC)**,
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Account-Workspace-Administration&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Cloud-Account-Workspace-Administration&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Account-Workspace-Administration&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Account-Workspace-Administration&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated directory helpful for your cloud platform engineering, FinOps, or IAM architecture, please consider **starring** ⭐ this repository and sharing it with your team!
+Thank you for exploring **Awesome Cloud Account & Workspace Administration**! If you find this curated directory helpful for your cloud platform engineering, FinOps, or IAM architecture, please consider **starring** ⭐, **forking** 🍴, and **sharing** 📢 this repository with your team and community.
+
+You can also support my work by buying me a coffee via my **[GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)** ☕💖.
 
 ---
 
